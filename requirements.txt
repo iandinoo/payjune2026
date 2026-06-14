@@ -1,0 +1,13 @@
+pyrofork
+python-dotenv
+motor
+requests
+pytz
+pymongo
+pykeyboard
+aiohttp
+pyromod==1.5
+qrcode
+bs4
+httpx
+Pillow
